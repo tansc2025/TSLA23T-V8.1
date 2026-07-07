@@ -1,0 +1,36 @@
+{
+  "version": "V8.1",
+  "description": "External configuration for TSLA23T V8.1 scoring and thresholds.",
+  "bb_definition": {
+    "BB_Buy": "Current 5-day low is near previous chart-pattern low from the selected lookback window, e.g. 50 to 100 trading days ago.",
+    "BB_Sell": "Current 5-day high is near previous chart-pattern high from the selected lookback window, e.g. 50 to 100 trading days ago.",
+    "note": "BB in V8.1 is not Bollinger Band and not adjacent candle comparison. It uses a chart-pattern support/resistance lookback range."
+  },
+  "bb_tolerance_pct": 3.0,
+  "bb_min_lookback_days": 50,
+  "bb_max_lookback_days": 100,
+  "bb_current_window_days": 5,
+  "gap_threshold_pct": 1.0,
+  "high_volume_mult": 1.5,
+  "super_high_volume_mult": 2.5,
+  "buy_score_threshold": 60,
+  "sell_score_threshold": -30,
+  "scores": {
+    "Gap_Up": 15,
+    "High_Volume_Gap_Up": 25,
+    "Super_High_Volume_Gap_Up": 35,
+    "Gap_Down": -15,
+    "High_Volume_Gap_Down": -25,
+    "BB_Buy": 20,
+    "BB_Sell": -20,
+    "RSI_Divergence": 16,
+    "MACD_Divergence": 16,
+    "Pocket_Pivot": 22,
+    "MA_5_10_20_UP": 12,
+    "MA_5_10_20_DOWN": -12,
+    "Relative_Strength": 8,
+    "Relative_Weakness": -8,
+    "MACD_Above_Zero": 5,
+    "MACD_Below_Zero": -5
+  }
+}
